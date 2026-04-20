@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskFlow - Gestor de Tareas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>TaskFlow</h1>
+    <p>Gestión de tareas con JavaScript, POO, eventos, asincronía y APIs</p>
+  </header>
+
+  <main class="app-main">
+    <section class="panel">
+      <h2>Nueva tarea</h2>
+      <form id="task-form">
+        <div class="field">
+          <label for="descripcion">Descripción</label>
+          <input type="text" id="descripcion" name="descripcion" required>
+        </div>
+
+        <div class="field">
+          <label for="fechaLimite">Fecha límite (opcional)</label>
+          <input type="date" id="fechaLimite" name="fechaLimite">
+        </div>
+
+        <button type="submit">Agregar tarea</button>
+      </form>
+      <p id="input-hint" class="hint">
+        Escribe al menos 3 caracteres para la descripción.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Lista de tareas</h2>
+      <div class="actions">
+        <button id="btn-cargar-api">Cargar tareas desde API</button>
+        <button id="btn-limpiar-todo" class="danger">Eliminar todas</button>
+      </div>
+      <ul id="lista-tareas" class="task-list"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Notificaciones</h2>
+      <div id="notificaciones" class="notifications"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>Módulo: Programación avanzada en JavaScript</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
